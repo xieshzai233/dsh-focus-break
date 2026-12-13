@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "url": "https://www.douyin.com/",
+  "startDelayMs": 1800,
+  "approvalDelayMs": 200,
+  "focusOnCompletion": true,
+  "processNames": ["DeepSeek Harness", "DeepSeek Harness Desktop", "deepseek-harness-desktop", "DSH Desktop", "dsh-desktop", "DSH"]
+}

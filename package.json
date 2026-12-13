@@ -1,0 +1,58 @@
+{
+  "name": "dsh-focus-break",
+  "version": "0.2.0",
+  "description": "Open your break page while DeepSeek Harness works; return to DSH for approval and on completion.",
+  "type": "module",
+  "main": "src/index.js",
+  "files": [
+    "src",
+    "cordis.patch.yml",
+    "config.example.json",
+    "README.md",
+    "locale"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "pack:check": "npm pack --dry-run"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-plugin-manager"
+      ]
+    }
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./client": "./src/client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": "~3.19.0"
+  },
+  "devDependencies": {
+    "@deepseek-ai/schemastery": "3.19.0",
+    "react": "18.3.1",
+    "react-test-renderer": "18.3.1"
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.4.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xieshzai233/dsh-focus-break.git"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "windows",
+    "productivity"
+  ]
+}
