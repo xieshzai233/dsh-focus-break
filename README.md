@@ -9,7 +9,7 @@ DSH的桌面端插件
 ## 安装
 
    ```powershell
-   dsh plugin --profile desktop add github:xieshzai233/dsh-focus-break"
+   dsh plugin --profile desktop add github:xieshzai233/dsh-focus-break
    ```
    
 ## 换成其他网页
