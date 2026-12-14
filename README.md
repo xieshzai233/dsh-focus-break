@@ -16,7 +16,7 @@
 ## 安装
 
 ```powershell
-dsh plugin --profile desktop add github:xieshzai233/dsh-focus-break
+dsh plugin --profile desktop add github:xiezai-777/dsh-focus-break
 ```
 
 ## 自定义休息网页
